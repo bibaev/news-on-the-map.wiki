@@ -36,6 +36,7 @@ coord: point --see (https://www.postgresql.org/docs/current/static/datatype-geom
 id: int primary key, 
 geo_id: int foreign key,
 date: date,
+url: String,
 category: int
 ```
 
