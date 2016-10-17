@@ -22,8 +22,10 @@ DataServer хранит в себе sql базу данных с таблица�
 Описание таблиц 
 * RawNews 
 ```
-id: int primary key, 
-data: text
+id: int primary key,
+text: text extracted from article,
+source_url: url of article source
+article_url: url of article itself
 ```
 * GeoNews 
 ``` 
