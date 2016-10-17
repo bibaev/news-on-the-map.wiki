@@ -24,6 +24,7 @@ DataServer хранит в себе sql базу данных с таблица�
 ```
 id: int primary key,
 text: text extracted from article,
+date: date when article was published
 source_url: url of article source
 article_url: url of article itself
 ```
